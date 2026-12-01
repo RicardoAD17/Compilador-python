@@ -1,0 +1,4 @@
+// Grupo 2, ejercicio 1: Matricula y cinco calificaciones
+main {
+int id; float a,b,c,d,e; cin >> id >> a >> b >> c >> d >> e; cout << id << (a+b+c+d+e)/5.0;
+}

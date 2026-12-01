@@ -1,0 +1,4 @@
+// Grupo 8, ejercicio 4: Contar ceros hasta -1
+main {
+int x,total; total=0; cin >> x; while(x!=-1) { if(x==0) then total++; end cin >> x; } cout << total;
+}

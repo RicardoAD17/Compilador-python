@@ -1,0 +1,31 @@
+STRINGS EN EL COMPILADOR
+
+Abre cualquiera de los ejemplos .txt de esta carpeta en el IDE y pulsa Ejecutar.
+
+Operaciones disponibles:
+- Declarar: string nombre; o string nombre = "Ana";
+- Valor inicial: cadena vacia, "".
+- Asignar: copia = nombre;
+- Leer: cin >> nombre; recibe una linea completa, con espacios, y permite linea vacia.
+- Imprimir: cout << nombre; o cout << "Hola, " << nombre << "\n";
+- Concatenar: saludo = "Hola, " + nombre;
+- Comparar: ==, !=, <, <=, > y >= entre dos cadenas.
+- Usar comparaciones en if, while, do y expresiones logicas.
+- Acentos y Unicode UTF-8; escapes de literales como \n, \t, comillas y barra invertida.
+
+Las comparaciones distinguen mayusculas/minusculas y siguen el orden lexicografico
+Unicode de sus bytes UTF-8; no son una ordenacion linguistica espanola.
+La asignacion conserva valores: modificar una variable no modifica sus copias.
+No hay conversion automatica entre string y numeros. Para mezclarlos en salida
+usa cout << texto << numero, en lugar de texto + numero.
+No se admiten operaciones numericas, ++/-- ni signo unario sobre string.
+
+Para enviar una cadena vacia, deja la entrada vacia y pulsa Enter o Enviar.
+Los espacios al inicio y final se conservan.
+Limite: 4096 bytes UTF-8 por cadena; no se admite el caracter nulo.
+La TM informa un error ante exceso de longitud o falta de memoria.
+El banco de cadenas tiene 4095 valores no vacios distintos vivos; recoge automaticamente
+valores que ya no estan referenciados. Las constantes del .tm se codifican como hexadecimal
+en LDCS; la vista .ci muestra los literales legibles y las operaciones de concatenacion.
+
+Estos ejemplos complementan los 60 ejercicios del PDF; no los reemplazan.

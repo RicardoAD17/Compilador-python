@@ -1,0 +1,9 @@
+// Grupo 4, ejercicio 2: Funcion por numero de opcion
+main {
+int num,v; float resultado; cin >> num >> v;
+if(num==1) then resultado=100.0*v;
+else if(num==2) then resultado=100.0^v;
+else if(num==3) then resultado=100.0/v;
+else resultado=0.0; end end end
+cout << resultado;
+}

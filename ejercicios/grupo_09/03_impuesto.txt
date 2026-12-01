@@ -1,0 +1,10 @@
+// Grupo 9, ejercicio 3: Precio mas impuesto progresivo
+main {
+float precio,impuesto,tasa; cin >> precio;
+if(precio<=20.0) then impuesto=0.0;
+else if(precio<=40.0) then impuesto=(precio-20.0)*0.30;
+else if(precio>500.0) then tasa=0.50; else tasa=0.40; end
+ impuesto=6.0+(precio-40.0)*tasa;
+end end
+cout << precio+impuesto;
+}

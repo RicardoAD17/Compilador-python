@@ -1,0 +1,1217 @@
+[
+  {
+    "grupo": 1,
+    "ejercicio": 1,
+    "clave": "inverso",
+    "archivo": "ejercicios/grupo_01/01_inverso.txt",
+    "entradas": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "esperado": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 1,
+    "ejercicio": 2,
+    "clave": "signo",
+    "archivo": "ejercicios/grupo_01/02_signo.txt",
+    "entradas": [
+      -5
+    ],
+    "esperado": [
+      1
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 1,
+    "ejercicio": 3,
+    "clave": "creciente",
+    "archivo": "ejercicios/grupo_01/03_creciente.txt",
+    "entradas": [
+      1,
+      2,
+      3
+    ],
+    "esperado": [
+      1
+    ],
+    "notas": "Creciente se interpreta estrictamente: valores iguales producen 0."
+  },
+  {
+    "grupo": 1,
+    "ejercicio": 4,
+    "clave": "fibonacci",
+    "archivo": "ejercicios/grupo_01/04_fibonacci.txt",
+    "entradas": [
+      10
+    ],
+    "esperado": [
+      34
+    ],
+    "notas": "Posiciones desde 1: termino 1=0, termino 2=1. N<1 produce -1."
+  },
+  {
+    "grupo": 1,
+    "ejercicio": 5,
+    "clave": "lluvia",
+    "archivo": "ejercicios/grupo_01/05_lluvia.txt",
+    "entradas": [
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      1,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30
+    ],
+    "esperado": [
+      20,
+      5,
+      1,
+      3
+    ],
+    "notas": "Entrada: 12 ternas norte,centro,sur. Salida: promedio centro, mes minimo sur (1..12), lluvia minima, region maxima (1 norte,2 centro,3 sur)."
+  },
+  {
+    "grupo": 2,
+    "ejercicio": 1,
+    "clave": "promedio",
+    "archivo": "ejercicios/grupo_02/01_promedio.txt",
+    "entradas": [
+      123,
+      8,
+      9,
+      10,
+      7,
+      8
+    ],
+    "esperado": [
+      123,
+      8.4
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 2,
+    "ejercicio": 2,
+    "clave": "grillo",
+    "archivo": "ejercicios/grupo_02/02_grillo.txt",
+    "entradas": [
+      50
+    ],
+    "esperado": [
+      52.5
+    ],
+    "notas": "h y N del enunciado se interpretan como la misma entrada. Se incluye validacion selectiva, aunque la formula por si sola es secuencial."
+  },
+  {
+    "grupo": 2,
+    "ejercicio": 3,
+    "clave": "impuesto",
+    "archivo": "ejercicios/grupo_02/03_impuesto.txt",
+    "entradas": [
+      600
+    ],
+    "esperado": [
+      886
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 2,
+    "ejercicio": 4,
+    "clave": "llamadas",
+    "archivo": "ejercicios/grupo_02/04_llamadas.txt",
+    "entradas": [
+      3,
+      1,
+      5,
+      2,
+      4,
+      3,
+      10
+    ],
+    "esperado": [
+      15.33
+    ],
+    "notas": "Entrada: cantidad de llamadas; por llamada tipo (1 internacional,2 nacional,3 local), minutos. Los precios de los tres primeros minutos se interpretan como tarifa del bloque completo. Las primeras 50 llamadas locales del conjunto son gratuitas."
+  },
+  {
+    "grupo": 2,
+    "ejercicio": 5,
+    "clave": "vinos",
+    "archivo": "ejercicios/grupo_02/05_vinos.txt",
+    "entradas": [
+      2,
+      2020,
+      1,
+      2,
+      0,
+      4,
+      5,
+      2021,
+      2,
+      7,
+      3,
+      1,
+      2
+    ],
+    "esperado": [
+      2020,
+      12,
+      2020,
+      2021,
+      15,
+      3,
+      9,
+      3,
+      5,
+      7,
+      2021,
+      7
+    ],
+    "notas": "Entrada: N, despues por anio identificador de anio y cinco producciones. Salida por anio: anio,total; si tipo3=0 se imprime tambien ese anio, con rotulo. Al final cinco totales y anio/produccion maxima tipo2. Empates: primer anio."
+  },
+  {
+    "grupo": 3,
+    "ejercicio": 1,
+    "clave": "rectangulo",
+    "archivo": "ejercicios/grupo_03/01_rectangulo.txt",
+    "entradas": [
+      3,
+      4
+    ],
+    "esperado": [
+      14,
+      12
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 3,
+    "ejercicio": 2,
+    "clave": "descendente",
+    "archivo": "ejercicios/grupo_03/02_descendente.txt",
+    "entradas": [
+      3,
+      8,
+      1
+    ],
+    "esperado": [
+      8,
+      3,
+      1
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 3,
+    "ejercicio": 3,
+    "clave": "mayor3",
+    "archivo": "ejercicios/grupo_03/03_mayor3.txt",
+    "entradas": [
+      2.5,
+      7.2,
+      7.2
+    ],
+    "esperado": [
+      7.2
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 3,
+    "ejercicio": 4,
+    "clave": "serie_potencias",
+    "archivo": "ejercicios/grupo_03/04_serie_potencias.txt",
+    "entradas": [
+      3
+    ],
+    "esperado": [
+      32
+    ],
+    "notas": "Se acumula en float para evitar el pequeno rango de int en esta serie."
+  },
+  {
+    "grupo": 3,
+    "ejercicio": 5,
+    "clave": "fabricas",
+    "archivo": "ejercicios/grupo_03/05_fabricas.txt",
+    "entradas": [
+      1,
+      42,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "esperado": [
+      42,
+      12,
+      42,
+      12
+    ],
+    "notas": "Entrada: N, luego por fabrica clave y 12 producciones mensuales. Se informa julio al procesarlo, total al terminar cada fabrica y maximo al final. Se admite N<1000; la imagen dice N<=100: no afecta el algoritmo."
+  },
+  {
+    "grupo": 4,
+    "ejercicio": 1,
+    "clave": "dinosaurio",
+    "archivo": "ejercicios/grupo_04/01_dinosaurio.txt",
+    "entradas": [
+      100,
+      10
+    ],
+    "esperado": [
+      45.359237,
+      3.048
+    ],
+    "notas": "Factores: libra internacional=0.45359237 kg, pie=0.3048 m."
+  },
+  {
+    "grupo": 4,
+    "ejercicio": 2,
+    "clave": "funcion",
+    "archivo": "ejercicios/grupo_04/02_funcion.txt",
+    "entradas": [
+      3,
+      8
+    ],
+    "esperado": [
+      12.5
+    ],
+    "notas": "La imagen usa 100*V, 100**V, 100/V segun NUM=1,2,3. ** se expresa con ^ en nuestro lenguaje."
+  },
+  {
+    "grupo": 4,
+    "ejercicio": 3,
+    "clave": "extras",
+    "archivo": "ejercicios/grupo_04/03_extras.txt",
+    "entradas": [
+      1000,
+      40,
+      2
+    ],
+    "esperado": [
+      2140
+    ],
+    "notas": "Entrada: sueldo, horas extra, categoria. Maximo 30 horas; categorias fuera de 1..4 no cobran extras."
+  },
+  {
+    "grupo": 4,
+    "ejercicio": 4,
+    "clave": "ventas",
+    "archivo": "ejercicios/grupo_04/04_ventas.txt",
+    "entradas": [
+      5,
+      100,
+      200,
+      201,
+      399,
+      400
+    ],
+    "esperado": [
+      2,
+      2,
+      1
+    ],
+    "notas": "El enunciado no indica fin de datos: se ingresa N al inicio. Se imprimen cantidades de las tres categorias."
+  },
+  {
+    "grupo": 4,
+    "ejercicio": 5,
+    "clave": "boletos",
+    "archivo": "ejercicios/grupo_04/05_boletos.txt",
+    "entradas": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      1,
+      2,
+      5,
+      1,
+      -1,
+      -1
+    ],
+    "esperado": [
+      1,
+      2,
+      20,
+      5,
+      1,
+      50,
+      2,
+      0,
+      0,
+      0,
+      1,
+      70
+    ],
+    "notas": "Entrada: cinco precios; pares clave,cantidad; termina con -1,-1. Salida: terna por venta, cinco cantidades por tipo y recaudacion total."
+  },
+  {
+    "grupo": 5,
+    "ejercicio": 1,
+    "clave": "cilindro",
+    "archivo": "ejercicios/grupo_05/01_cilindro.txt",
+    "entradas": [
+      2,
+      3
+    ],
+    "esperado": [
+      37.69911184307752,
+      37.69911184307752
+    ],
+    "notas": "Se respeta la formula de la imagen: area lateral=2*pi*r*h. Si se solicita area total, debe ser 2*pi*r*(h+r)."
+  },
+  {
+    "grupo": 5,
+    "ejercicio": 2,
+    "clave": "aumento",
+    "archivo": "ejercicios/grupo_05/02_aumento.txt",
+    "entradas": [
+      1000
+    ],
+    "esperado": [
+      1120
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 5,
+    "ejercicio": 3,
+    "clave": "facultad",
+    "archivo": "ejercicios/grupo_05/03_facultad.txt",
+    "entradas": [
+      100,
+      1,
+      6,
+      8.8
+    ],
+    "esperado": [
+      100,
+      1,
+      1
+    ],
+    "notas": "Carreras: 1 Economia,2 Computacion,3 Administracion,4 Contabilidad. Desigualdades segun la imagen. Rechazo imprime 0."
+  },
+  {
+    "grupo": 5,
+    "ejercicio": 4,
+    "clave": "extremos",
+    "archivo": "ejercicios/grupo_05/04_extremos.txt",
+    "entradas": [
+      4,
+      3,
+      -2,
+      8,
+      0
+    ],
+    "esperado": [
+      8,
+      -2
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 5,
+    "ejercicio": 5,
+    "clave": "vinos",
+    "archivo": "ejercicios/grupo_05/05_vinos.txt",
+    "entradas": [
+      2,
+      2020,
+      1,
+      2,
+      0,
+      4,
+      5,
+      2021,
+      2,
+      7,
+      3,
+      1,
+      2
+    ],
+    "esperado": [
+      2020,
+      12,
+      2020,
+      2021,
+      15,
+      3,
+      9,
+      3,
+      5,
+      7,
+      2021,
+      7
+    ],
+    "notas": "Entrada: N, despues por anio identificador de anio y cinco producciones. Salida por anio: anio,total; si tipo3=0 se imprime tambien ese anio, con rotulo. Al final cinco totales y anio/produccion maxima tipo2. Empates: primer anio."
+  },
+  {
+    "grupo": 6,
+    "ejercicio": 1,
+    "clave": "segundos",
+    "archivo": "ejercicios/grupo_06/01_segundos.txt",
+    "entradas": [
+      2
+    ],
+    "esperado": [
+      172800
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 6,
+    "ejercicio": 2,
+    "clave": "aprobado",
+    "archivo": "ejercicios/grupo_06/02_aprobado.txt",
+    "entradas": [
+      8
+    ],
+    "esperado": [
+      1
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 6,
+    "ejercicio": 3,
+    "clave": "hospital",
+    "archivo": "ejercicios/grupo_06/03_hospital.txt",
+    "entradas": [
+      1,
+      14,
+      2
+    ],
+    "esperado": [
+      55
+    ],
+    "notas": "Entrada: tipo de enfermedad, edad, dias. Recargo del 10% para edades 14..22, incluidos extremos."
+  },
+  {
+    "grupo": 6,
+    "ejercicio": 4,
+    "clave": "serie_alternada",
+    "archivo": "ejercicios/grupo_06/04_serie_alternada.txt",
+    "entradas": [
+      4
+    ],
+    "esperado": [
+      0.5833333333333333
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 6,
+    "ejercicio": 5,
+    "clave": "fabricas",
+    "archivo": "ejercicios/grupo_06/05_fabricas.txt",
+    "entradas": [
+      1,
+      42,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "esperado": [
+      42,
+      12,
+      42,
+      12
+    ],
+    "notas": "Entrada: N, luego por fabrica clave y 12 producciones mensuales. Se informa julio al procesarlo, total al terminar cada fabrica y maximo al final. Se admite N<1000; la imagen dice N<=100: no afecta el algoritmo."
+  },
+  {
+    "grupo": 7,
+    "ejercicio": 1,
+    "clave": "expresion",
+    "archivo": "ejercicios/grupo_07/01_expresion.txt",
+    "entradas": [
+      1,
+      1
+    ],
+    "esperado": [
+      1.3333333333333333
+    ],
+    "notas": "El cociente matematico se obtiene usando 3.0; con 3 el lenguaje realiza division entera."
+  },
+  {
+    "grupo": 7,
+    "ejercicio": 2,
+    "clave": "signo",
+    "archivo": "ejercicios/grupo_07/02_signo.txt",
+    "entradas": [
+      -5
+    ],
+    "esperado": [
+      1
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 7,
+    "ejercicio": 3,
+    "clave": "ascendente",
+    "archivo": "ejercicios/grupo_07/03_ascendente.txt",
+    "entradas": [
+      3,
+      8,
+      1
+    ],
+    "esperado": [
+      1,
+      3,
+      8
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 7,
+    "ejercicio": 4,
+    "clave": "votos",
+    "archivo": "ejercicios/grupo_07/04_votos.txt",
+    "entradas": [
+      1,
+      3,
+      1,
+      4,
+      2,
+      2,
+      1,
+      4,
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      4,
+      0
+    ],
+    "esperado": [
+      8,
+      50,
+      3,
+      18.75,
+      2,
+      12.5,
+      3,
+      18.75
+    ],
+    "notas": "Se imprimen conteo y porcentaje de cada candidato en orden 1..4. Votos fuera de 1..4 no cuentan. Con cero votantes todos los porcentajes son cero."
+  },
+  {
+    "grupo": 7,
+    "ejercicio": 5,
+    "clave": "fabricas",
+    "archivo": "ejercicios/grupo_07/05_fabricas.txt",
+    "entradas": [
+      1,
+      42,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "esperado": [
+      42,
+      12,
+      42,
+      12
+    ],
+    "notas": "Entrada: N, luego por fabrica clave y 12 producciones mensuales. Se informa julio al procesarlo, total al terminar cada fabrica y maximo al final. Se admite N<1000; la imagen dice N<=100: no afecta el algoritmo."
+  },
+  {
+    "grupo": 8,
+    "ejercicio": 1,
+    "clave": "cambio",
+    "archivo": "ejercicios/grupo_08/01_cambio.txt",
+    "entradas": [
+      12.5,
+      20
+    ],
+    "esperado": [
+      7.5
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 8,
+    "ejercicio": 2,
+    "clave": "condicion_pq",
+    "archivo": "ejercicios/grupo_08/02_condicion_pq.txt",
+    "entradas": [
+      2,
+      3
+    ],
+    "esperado": [
+      1
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 8,
+    "ejercicio": 3,
+    "clave": "descuento",
+    "archivo": "ejercicios/grupo_08/03_descuento.txt",
+    "entradas": [
+      1000
+    ],
+    "esperado": [
+      950
+    ],
+    "notas": "La tabla solapa limites: se adopta [500,1000], (1000,7000], (7000,15000]. Confirmar limites con la docente."
+  },
+  {
+    "grupo": 8,
+    "ejercicio": 4,
+    "clave": "ceros",
+    "archivo": "ejercicios/grupo_08/04_ceros.txt",
+    "entradas": [
+      0,
+      3,
+      0,
+      -2,
+      0,
+      -1
+    ],
+    "esperado": [
+      3
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 8,
+    "ejercicio": 5,
+    "clave": "vinos",
+    "archivo": "ejercicios/grupo_08/05_vinos.txt",
+    "entradas": [
+      2,
+      2020,
+      1,
+      2,
+      0,
+      4,
+      5,
+      2021,
+      2,
+      7,
+      3,
+      1,
+      2
+    ],
+    "esperado": [
+      2020,
+      12,
+      2020,
+      2021,
+      15,
+      3,
+      9,
+      3,
+      5,
+      7,
+      2021,
+      7
+    ],
+    "notas": "Entrada: N, despues por anio identificador de anio y cinco producciones. Salida por anio: anio,total; si tipo3=0 se imprime tambien ese anio, con rotulo. Al final cinco totales y anio/produccion maxima tipo2. Empates: primer anio."
+  },
+  {
+    "grupo": 9,
+    "ejercicio": 1,
+    "clave": "cilindro",
+    "archivo": "ejercicios/grupo_09/01_cilindro.txt",
+    "entradas": [
+      2,
+      3
+    ],
+    "esperado": [
+      37.69911184307752,
+      37.69911184307752
+    ],
+    "notas": "Se respeta la formula de la imagen: area lateral=2*pi*r*h. Si se solicita area total, debe ser 2*pi*r*(h+r)."
+  },
+  {
+    "grupo": 9,
+    "ejercicio": 2,
+    "clave": "grillo",
+    "archivo": "ejercicios/grupo_09/02_grillo.txt",
+    "entradas": [
+      50
+    ],
+    "esperado": [
+      52.5
+    ],
+    "notas": "h y N del enunciado se interpretan como la misma entrada. Se incluye validacion selectiva, aunque la formula por si sola es secuencial."
+  },
+  {
+    "grupo": 9,
+    "ejercicio": 3,
+    "clave": "impuesto",
+    "archivo": "ejercicios/grupo_09/03_impuesto.txt",
+    "entradas": [
+      600
+    ],
+    "esperado": [
+      886
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 9,
+    "ejercicio": 4,
+    "clave": "primos",
+    "archivo": "ejercicios/grupo_09/04_primos.txt",
+    "entradas": [
+      10
+    ],
+    "esperado": [
+      2,
+      3,
+      5,
+      7,
+      4
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 9,
+    "ejercicio": 5,
+    "clave": "lluvia",
+    "archivo": "ejercicios/grupo_09/05_lluvia.txt",
+    "entradas": [
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      1,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30
+    ],
+    "esperado": [
+      20,
+      5,
+      1,
+      3
+    ],
+    "notas": "Entrada: 12 ternas norte,centro,sur. Salida: promedio centro, mes minimo sur (1..12), lluvia minima, region maxima (1 norte,2 centro,3 sur)."
+  },
+  {
+    "grupo": 10,
+    "ejercicio": 1,
+    "clave": "rectangulo",
+    "archivo": "ejercicios/grupo_10/01_rectangulo.txt",
+    "entradas": [
+      3,
+      4
+    ],
+    "esperado": [
+      14,
+      12
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 10,
+    "ejercicio": 2,
+    "clave": "sueldo_categoria",
+    "archivo": "ejercicios/grupo_10/02_sueldo_categoria.txt",
+    "entradas": [
+      3,
+      1000
+    ],
+    "esperado": [
+      3,
+      1080
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 10,
+    "ejercicio": 3,
+    "clave": "mayor3",
+    "archivo": "ejercicios/grupo_10/03_mayor3.txt",
+    "entradas": [
+      2.5,
+      7.2,
+      7.2
+    ],
+    "esperado": [
+      7.2
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 10,
+    "ejercicio": 4,
+    "clave": "perfectos",
+    "archivo": "ejercicios/grupo_10/04_perfectos.txt",
+    "entradas": [
+      30
+    ],
+    "esperado": [
+      6,
+      28
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 10,
+    "ejercicio": 5,
+    "clave": "boletos",
+    "archivo": "ejercicios/grupo_10/05_boletos.txt",
+    "entradas": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      1,
+      2,
+      5,
+      1,
+      -1,
+      -1
+    ],
+    "esperado": [
+      1,
+      2,
+      20,
+      5,
+      1,
+      50,
+      2,
+      0,
+      0,
+      0,
+      1,
+      70
+    ],
+    "notas": "Entrada: cinco precios; pares clave,cantidad; termina con -1,-1. Salida: terna por venta, cinco cantidades por tipo y recaudacion total."
+  },
+  {
+    "grupo": 11,
+    "ejercicio": 1,
+    "clave": "cambio",
+    "archivo": "ejercicios/grupo_11/01_cambio.txt",
+    "entradas": [
+      12.5,
+      20
+    ],
+    "esperado": [
+      7.5
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 11,
+    "ejercicio": 2,
+    "clave": "sueldo_categoria",
+    "archivo": "ejercicios/grupo_11/02_sueldo_categoria.txt",
+    "entradas": [
+      3,
+      1000
+    ],
+    "esperado": [
+      3,
+      1080
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 11,
+    "ejercicio": 3,
+    "clave": "zonas",
+    "archivo": "ejercicios/grupo_11/03_zonas.txt",
+    "entradas": [
+      15,
+      3
+    ],
+    "esperado": [
+      6.6
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 11,
+    "ejercicio": 4,
+    "clave": "ulam",
+    "archivo": "ejercicios/grupo_11/04_ulam.txt",
+    "entradas": [
+      26
+    ],
+    "esperado": [
+      26,
+      13,
+      40,
+      20,
+      10,
+      5,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "notas": "El programa genera la sucesion para la entrada; no demuestra la conjetura para todo entero. El simulador detecta desbordamiento y limita pasos."
+  },
+  {
+    "grupo": 11,
+    "ejercicio": 5,
+    "clave": "lluvia",
+    "archivo": "ejercicios/grupo_11/05_lluvia.txt",
+    "entradas": [
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      1,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30,
+      10,
+      20,
+      30
+    ],
+    "esperado": [
+      20,
+      5,
+      1,
+      3
+    ],
+    "notas": "Entrada: 12 ternas norte,centro,sur. Salida: promedio centro, mes minimo sur (1..12), lluvia minima, region maxima (1 norte,2 centro,3 sur)."
+  },
+  {
+    "grupo": 12,
+    "ejercicio": 1,
+    "clave": "expresion",
+    "archivo": "ejercicios/grupo_12/01_expresion.txt",
+    "entradas": [
+      1,
+      1
+    ],
+    "esperado": [
+      1.3333333333333333
+    ],
+    "notas": "El cociente matematico se obtiene usando 3.0; con 3 el lenguaje realiza division entera."
+  },
+  {
+    "grupo": 12,
+    "ejercicio": 2,
+    "clave": "condicion_pq",
+    "archivo": "ejercicios/grupo_12/02_condicion_pq.txt",
+    "entradas": [
+      2,
+      3
+    ],
+    "esperado": [
+      1
+    ],
+    "notas": ""
+  },
+  {
+    "grupo": 12,
+    "ejercicio": 3,
+    "clave": "descuento",
+    "archivo": "ejercicios/grupo_12/03_descuento.txt",
+    "entradas": [
+      1000
+    ],
+    "esperado": [
+      950
+    ],
+    "notas": "La tabla solapa limites: se adopta [500,1000], (1000,7000], (7000,15000]. Confirmar limites con la docente."
+  },
+  {
+    "grupo": 12,
+    "ejercicio": 4,
+    "clave": "votos",
+    "archivo": "ejercicios/grupo_12/04_votos.txt",
+    "entradas": [
+      1,
+      3,
+      1,
+      4,
+      2,
+      2,
+      1,
+      4,
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      4,
+      0
+    ],
+    "esperado": [
+      8,
+      50,
+      3,
+      18.75,
+      2,
+      12.5,
+      3,
+      18.75
+    ],
+    "notas": "Se imprimen conteo y porcentaje de cada candidato en orden 1..4. Votos fuera de 1..4 no cuentan. Con cero votantes todos los porcentajes son cero."
+  },
+  {
+    "grupo": 12,
+    "ejercicio": 5,
+    "clave": "boletos",
+    "archivo": "ejercicios/grupo_12/05_boletos.txt",
+    "entradas": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      1,
+      2,
+      5,
+      1,
+      -1,
+      -1
+    ],
+    "esperado": [
+      1,
+      2,
+      20,
+      5,
+      1,
+      50,
+      2,
+      0,
+      0,
+      0,
+      1,
+      70
+    ],
+    "notas": "Entrada: cinco precios; pares clave,cantidad; termina con -1,-1. Salida: terna por venta, cinco cantidades por tipo y recaudacion total."
+  }
+]

@@ -1,0 +1,8 @@
+// Grupo 11, ejercicio 3: Costo de llamada por zona
+main {
+int clave; float minutos,tarifa; cin >> clave >> minutos; tarifa=0.0;
+if(clave==12) then tarifa=2.0; else if(clave==15) then tarifa=2.2;
+else if(clave==18) then tarifa=4.5; else if(clave==19) then tarifa=3.5;
+else if(clave==23 || clave==25) then tarifa=6.0; else if(clave==29) then tarifa=5.0; end end end end end end
+cout << minutos*tarifa;
+}

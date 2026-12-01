@@ -1,0 +1,13 @@
+main {
+    string primero, segundo, temporal;
+    cout << "Primer nombre:\n";
+    cin >> primero;
+    cout << "Segundo nombre:\n";
+    cin >> segundo;
+    if (primero > segundo) then
+        temporal = primero;
+        primero = segundo;
+        segundo = temporal;
+    end
+    cout << "Orden lexicográfico:\n" << primero << "\n" << segundo << "\n";
+}

@@ -1,0 +1,14 @@
+// Grupo 6, ejercicio 5: Produccion anual de fabricas
+main {
+int n,i,clave,mes,mejor; float produccion,total,maximo;
+cin >> n; i=0; mejor=0; maximo=0.0;
+while(i<n) { cin >> clave; mes=1; total=0.0;
+ while(mes<=12) { cin >> produccion; total=total+produccion;
+  if(mes==7 && produccion>3000000.0) then cout << "Clave con julio superior al limite:\n" << clave; end
+  mes++;
+ }
+ cout << "Clave y total anual:\n" << clave << total;
+ if(i==0 || total>maximo) then maximo=total; mejor=clave; end
+ i++;
+} cout << "Mayor produccion: clave y total:\n" << mejor << maximo;
+}

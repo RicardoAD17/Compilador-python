@@ -1,0 +1,4 @@
+// Grupo 5, ejercicio 2: Aumento de sueldo por umbral
+main {
+float sueldo; cin >> sueldo; if(sueldo<1000.0) then sueldo=sueldo*1.15; else sueldo=sueldo*1.12; end cout << sueldo;
+}

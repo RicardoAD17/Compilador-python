@@ -1,0 +1,6 @@
+// Grupo 6, ejercicio 4: Serie armonica alternada
+main {
+int n,i; float suma; cin >> n; suma=0.0; i=1;
+while(i<=n) { if(i%2==1) then suma=suma+1.0/i; else suma=suma-1.0/i; end i++; }
+cout << suma;
+}

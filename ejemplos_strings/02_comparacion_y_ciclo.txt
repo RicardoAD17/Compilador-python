@@ -1,0 +1,16 @@
+main {
+    string respuesta;
+    int intentos = 0;
+    bool correcto = false;
+    while (intentos < 3 && !correcto) {
+        cout << "Escribe compiladores:\n";
+        cin >> respuesta;
+        correcto = respuesta == "compiladores";
+        if (correcto) then
+            cout << "Respuesta correcta.\n";
+        else
+            cout << "Intenta de nuevo.\n";
+        end
+        intentos++;
+    }
+}

@@ -1,0 +1,15 @@
+// Grupo 8, ejercicio 5: Produccion de cinco tipos de vino
+main {
+int n,i,anio,maxAnio; float a,b,c,d,e,t1,t2,t3,t4,t5,maxTipo2;
+cin >> n; i=0; t1=0.0; t2=0.0; t3=0.0; t4=0.0; t5=0.0; maxAnio=0; maxTipo2=0.0;
+while(i<n) {
+ cin >> anio >> a >> b >> c >> d >> e;
+ t1=t1+a; t2=t2+b; t3=t3+c; t4=t4+d; t5=t5+e;
+ cout << "Anio y total anual:\n" << anio << a+b+c+d+e;
+ if(i==0 || b>maxTipo2) then maxTipo2=b; maxAnio=anio; end
+ if(c==0.0) then cout << "Sin produccion de vino 3:\n" << anio; end
+ i++;
+}
+cout << "Totales tipos 1 a 5:\n" << t1 << t2 << t3 << t4 << t5;
+cout << "Anio y maximo del tipo 2:\n" << maxAnio << maxTipo2;
+}

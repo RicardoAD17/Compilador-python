@@ -1,0 +1,4 @@
+// Grupo 12, ejercicio 1: Cuadrado de suma dividido entre tres
+main {
+int a,b; cin >> a >> b; cout << (a+b)^2/3.0;
+}

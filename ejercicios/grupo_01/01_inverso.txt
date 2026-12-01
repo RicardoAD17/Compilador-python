@@ -1,0 +1,4 @@
+// Grupo 1, ejercicio 1: Cuatro enteros en orden inverso
+main {
+int a,b,c,d; cin >> a >> b >> c >> d; cout << d << c << b << a;
+}

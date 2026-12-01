@@ -1,0 +1,15 @@
+main {
+    string nombre;
+    float a, b, c, promedio;
+    cout << "Nombre completo:\n";
+    cin >> nombre;
+    cout << "Tres calificaciones, una por entrada:\n";
+    cin >> a >> b >> c;
+    promedio = (a + b + c) / 3.0;
+    cout << "Alumno: " << nombre << "\nPromedio: " << promedio;
+    if (promedio >= 8.0) then
+        cout << nombre + ": aprobado\n";
+    else
+        cout << nombre + ": reprobado\n";
+    end
+}

@@ -1,0 +1,8 @@
+// Grupo 4, ejercicio 4: Clasificacion de ventas
+main {
+int n,i,bajas,medias,altas; float venta; cin >> n; i=0; bajas=0; medias=0; altas=0;
+while(i<n) { cin >> venta;
+ if(venta<=200.0) then bajas++; else if(venta<400.0) then medias++; else altas++; end end
+ i++;
+} cout << bajas << medias << altas;
+}

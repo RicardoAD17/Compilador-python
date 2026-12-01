@@ -1,0 +1,8 @@
+// Grupo 10, ejercicio 4: Numeros perfectos hasta N
+main {
+int limite,n,d,suma; cin >> limite; n=2;
+while(n<=limite) { d=2; suma=1;
+ while(d<=n/d) { if(n%d==0) then suma=suma+d; if(d!=n/d) then suma=suma+n/d; end end d++; }
+ if(suma==n) then cout << n; end n++;
+}
+}

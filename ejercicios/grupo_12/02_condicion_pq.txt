@@ -1,0 +1,4 @@
+// Grupo 12, ejercicio 2: Condicion con potencias
+main {
+int p,q; cin >> p >> q; if(p^3+q^4-2*p^2<680) then cout << 1; else cout << 0; end
+}

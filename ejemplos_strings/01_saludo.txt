@@ -1,0 +1,7 @@
+main {
+    string nombre, saludo;
+    cout << "¿Cómo te llamas?\n";
+    cin >> nombre;
+    saludo = "Hola, " + nombre + "!\n";
+    cout << saludo;
+}

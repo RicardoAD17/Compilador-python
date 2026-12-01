@@ -1,0 +1,29 @@
+EJERCICIOS DEL PDF: 12 GRUPOS, 60 PROGRAMAS
+
+Abre el .txt del ejercicio en el IDE. Presiona Ejecutar. Introduce los datos de su archivo .entrada.txt, uno por linea. Los .esperado.txt contienen las salidas numericas en orden; algunos programas incluyen rotulos de texto adicionales.
+
+Secuencial: ejercicio 1. Selectivos: 2 y 3. Repetitivos: 4 y 5.
+
+CONVENCIONES Y AMBIGUEDADES
+creciente: Creciente se interpreta estrictamente: valores iguales producen 0.
+fibonacci: Posiciones desde 1: termino 1=0, termino 2=1. N<1 produce -1.
+lluvia: Entrada: 12 ternas norte,centro,sur. Salida: promedio centro, mes minimo sur (1..12), lluvia minima, region maxima (1 norte,2 centro,3 sur).
+grillo: h y N del enunciado se interpretan como la misma entrada. Se incluye validacion selectiva, aunque la formula por si sola es secuencial.
+llamadas: Entrada: cantidad de llamadas; por llamada tipo (1 internacional,2 nacional,3 local), minutos. Los precios de los tres primeros minutos se interpretan como tarifa del bloque completo. Las primeras 50 llamadas locales del conjunto son gratuitas.
+vinos: Entrada: N, despues por anio identificador de anio y cinco producciones. Salida por anio: anio,total; si tipo3=0 se imprime tambien ese anio, con rotulo. Al final cinco totales y anio/produccion maxima tipo2. Empates: primer anio.
+serie_potencias: Se acumula en float para evitar el pequeno rango de int en esta serie.
+fabricas: Entrada: N, luego por fabrica clave y 12 producciones mensuales. Se informa julio al procesarlo, total al terminar cada fabrica y maximo al final. Se admite N<1000; la imagen dice N<=100: no afecta el algoritmo.
+dinosaurio: Factores: libra internacional=0.45359237 kg, pie=0.3048 m.
+funcion: La imagen usa 100*V, 100**V, 100/V segun NUM=1,2,3. ** se expresa con ^ en nuestro lenguaje.
+extras: Entrada: sueldo, horas extra, categoria. Maximo 30 horas; categorias fuera de 1..4 no cobran extras.
+ventas: El enunciado no indica fin de datos: se ingresa N al inicio. Se imprimen cantidades de las tres categorias.
+boletos: Entrada: cinco precios; pares clave,cantidad; termina con -1,-1. Salida: terna por venta, cinco cantidades por tipo y recaudacion total.
+cilindro: Se respeta la formula de la imagen: area lateral=2*pi*r*h. Si se solicita area total, debe ser 2*pi*r*(h+r).
+facultad: Carreras: 1 Economia,2 Computacion,3 Administracion,4 Contabilidad. Desigualdades segun la imagen. Rechazo imprime 0.
+hospital: Entrada: tipo de enfermedad, edad, dias. Recargo del 10% para edades 14..22, incluidos extremos.
+expresion: El cociente matematico se obtiene usando 3.0; con 3 el lenguaje realiza division entera.
+votos: Se imprimen conteo y porcentaje de cada candidato en orden 1..4. Votos fuera de 1..4 no cuentan. Con cero votantes todos los porcentajes son cero.
+descuento: La tabla solapa limites: se adopta [500,1000], (1000,7000], (7000,15000]. Confirmar limites con la docente.
+ulam: El programa genera la sucesion para la entrada; no demuestra la conjetura para todo entero. El simulador detecta desbordamiento y limita pasos.
+
+Los limites de entrada, redondeo y convenciones ambiguas deben confirmarse con la docente. No se garantiza exactitud arbitraria: int tiene 32 bits y float usa double IEEE 754. No hay arreglos ni funciones en el lenguaje; estos ejercicios se resuelven por lectura secuencial y acumuladores.

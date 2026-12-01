@@ -1,94 +1,27 @@
+"""Análisis léxico: tokens atómicos, cadenas escapadas y errores localizados."""
 import re
-
 TOKEN_ESPECIFICATION = [
-    ('COMENTARIO_MULTI', r'/\*[\s\S]*?\*/'),
-    ('COMENTARIO_LINEA', r'//.*'),
-    ('STRING',           r'"[^"]*"'),
-    ('CHAR',             r"'[^']*'"),
-    
-    # 1. SOLUCIÓN AL 32.algo:
-    # Captura un número seguido de un punto, PERO que NO tenga un número después.
-    ('NUMERO_MALFORMADO',r'\d+\.(?!\d)'), 
-    
-    ('FLOTANTE',         r'\d+\.\d+'),
-    ('ENTERO',           r'\d+'),
-    ('PALABRAS_RESERVADAS', r'\b(if|else|while|do|end|switch|case|int|float|bool|main|cin|cout|then|until|true|false)\b'),
-    ('IDENTIFICADORES',  r'[a-zA-Z_][a-zA-Z0-9_]*'),
-    
-    # 2. SOLUCIÓN A SÍMBOLOS SEPARADOS (+ \n +):
-    # Agregamos [ \t\n]* en medio de los símbolos dobles para permitir espacios o saltos
-    ('OP_RELACIONAL',    r'=[ \t\n]*=|![ \t\n]*=|<[ \t\n]*=|>[ \t\n]*=|<|>'),
-    ('OP_LOG',           r'&[ \t\n]*&|\|[ \t\n]*\||!'),
-    ('OP_ARIT',          r'\+[ \t\n]*\+|-[ \t\n]*-|\+|-|\*|/|%|\^'),
-    
-    ('ASIGNACION',       r'='),
-    ('SIMBOLOS',         r'[(){},;]'),
-    ('SALTOLINEA',       r'\n'),
-    ('SALTOS',           r'[ \t]+'),
-    ('EXCEPCION',        r'.') 
-]
-
-TOK_REGEX = '|'.join('(?P<%s>%s)' % pair for pair in TOKEN_ESPECIFICATION)
-GET_TOKEN = re.compile(TOK_REGEX)
-
+ ('COMENTARIO_MULTI',r'/\*[\s\S]*?\*/'), ('COMENTARIO_LINEA',r'//[^\n]*'),
+ ('STRING',r'"(?:\\[^\n]|[^"\\\n])*"'),
+ ('FLOTANTE',r'(?:\d+\.\d+(?:[eE][+-]?\d+)?|\d+[eE][+-]?\d+)'),
+ ('NUMERO_MALFORMADO',r'\d+\.(?!\d)'), ('ENTERO',r'\d+'),
+ ('PALABRAS_RESERVADAS',r'\b(?:if|else|while|do|end|int|float|bool|string|main|cin|cout|then|until|true|false)\b'),
+ ('IDENTIFICADORES',r'[a-zA-Z_][a-zA-Z0-9_]*'),
+ ('OP_IO',r'<<|>>'), ('OP_RELACIONAL',r'==|!=|<=|>=|<|>'),
+ ('OP_LOG',r'&&|\|\||!'), ('OP_ARIT',r'\+\+|--|\+|-|\*|/|%|\^'),
+ ('ASIGNACION',r'='), ('SIMBOLOS',r'[(){},;]'), ('ESPACIO',r'\s+'), ('EXCEPCION',r'.')]
+GET_TOKEN=re.compile('|'.join(f'(?P<{k}>{v})' for k,v in TOKEN_ESPECIFICATION))
 def analizar(codigo_fuente):
-    tokens_validos = []
-    errores = []
-    
-    line_num = 1
-    line_start = 0
-    
-    for match in GET_TOKEN.finditer(codigo_fuente):
-        kind = match.lastgroup
-        value = match.group()
-        column = match.start() - line_start + 1 
-        
-        if kind == 'SALTOLINEA':
-            line_start = match.end()
-            line_num += 1
-            continue
-        elif kind == 'SALTOS' or kind == 'COMENTARIO_LINEA':
-            continue
-        elif kind == 'COMENTARIO_MULTI':
-            line_num += value.count('\n')
-            if '\n' in value:
-                line_start = match.start() + value.rfind('\n') + 1
-            continue
-            
- 
-        elif kind == 'NUMERO_MALFORMADO':
-            errores.append({
-                'caracter': value, 
-                'linea': line_num, 
-                'columna': column,
-                'mensaje': f"ERROR LÉXICO: Número mal formado '{value}' en Línea {line_num}, Col. {column}"
-            })
-            continue # Lo reporta como error y no lo guarda como token
-            
-        elif kind == 'EXCEPCION':
-            errores.append({
-                'caracter': value, 
-                'linea': line_num, 
-                'columna': column,
-                'mensaje': f"ERROR LÉXICO: Caracter no reconocido '{value}' en Línea {line_num}, Col. {column}"
-            })
-            continue
-
-        # ====================================================
-        # MANEJO DE SÍMBOLOS CON ESPACIOS (+ \n +)
-        # ====================================================
-        if kind in ['OP_RELACIONAL', 'OP_LOG', 'OP_ARIT']:
-            # Limpiamos los espacios internos solo visualmente para mandarlo bonito a la tabla
-            lexema_limpio = value.replace(' ', '').replace('\t', '').replace('\n', '')
-            tokens_validos.append({'tipo': kind, 'lexema': lexema_limpio, 'linea': line_num, 'columna': column})
-            
-            # Si el analizador "se tragó" un salto de línea dentro del símbolo, actualizamos el conteo
-            if '\n' in value:
-                line_num += value.count('\n')
-                line_start = match.start() + value.rfind('\n') + 1
-            continue
-            
-        # Para el resto de tokens válidos
-        tokens_validos.append({'tipo': kind, 'lexema': value, 'linea': line_num, 'columna': column})
-        
-    return tokens_validos, errores
+    tokens=[]; errores=[]; linea=1; inicio=0
+    for m in GET_TOKEN.finditer(codigo_fuente):
+        tipo=m.lastgroup; valor=m.group(); columna=m.start()-inicio+1
+        if tipo not in ('ESPACIO','COMENTARIO_MULTI','COMENTARIO_LINEA'):
+            if tipo in ('EXCEPCION','NUMERO_MALFORMADO'):
+                errores.append(dict(mensaje=f"ERROR LÉXICO: Token inválido {valor!r} — Línea {linea}, Col. {columna}",caracter=valor,linea=linea,columna=columna))
+            else: tokens.append(dict(tipo=tipo,lexema=valor,linea=linea,columna=columna))
+        if '\n' in valor: linea+=valor.count('\n'); inicio=m.start()+valor.rfind('\n')+1
+    # Un comentario abierto no debe convertirse silenciosamente en división y producto.
+    for i,t in enumerate(tokens[:-1]):
+        if t['lexema']=='/' and tokens[i+1]['lexema']=='*' and t['linea']==tokens[i+1]['linea'] and tokens[i+1]['columna']==t['columna']+1:
+            errores.append(dict(mensaje=f"ERROR LÉXICO: Comentario sin cierre — Línea {t['linea']}",linea=t['linea'],columna=t['columna']))
+    return tokens,errores

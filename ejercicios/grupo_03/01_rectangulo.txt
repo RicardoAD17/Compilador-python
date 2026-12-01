@@ -1,0 +1,4 @@
+// Grupo 3, ejercicio 1: Perimetro y area de rectangulo
+main {
+float b,h; cin >> b >> h; cout << 2.0*(b+h) << b*h;
+}

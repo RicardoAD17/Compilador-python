@@ -1,0 +1,4 @@
+// Grupo 3, ejercicio 3: Mayor de tres numeros reales
+main {
+float a,b,c,m; cin >> a >> b >> c; m=a; if(b>m) then m=b; end if(c>m) then m=c; end cout << m;
+}

@@ -1,0 +1,9 @@
+// Grupo 5, ejercicio 3: Seleccion de alumnos
+main {
+int matricula,carrera,semestre; float promedio; bool aceptado;
+cin >> matricula >> carrera >> semestre >> promedio; aceptado=false;
+if(carrera==1) then aceptado=(semestre>=6 && promedio>=8.8);
+else if(carrera==2) then aceptado=(semestre>6 && promedio>8.5);
+else if(carrera==3 || carrera==4) then aceptado=(semestre>5 && promedio>8.5); end end end
+if(aceptado) then cout << matricula << carrera << 1; else cout << 0; end
+}

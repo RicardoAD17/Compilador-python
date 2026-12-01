@@ -1,0 +1,7 @@
+// Grupo 11, ejercicio 2: Aumento por categoria
+main {
+int categoria; float sueldo,tasa; cin >> categoria >> sueldo; tasa=0.0;
+if(categoria==1) then tasa=0.15; else if(categoria==2) then tasa=0.10;
+else if(categoria==3) then tasa=0.08; else if(categoria==4) then tasa=0.07; end end end end
+cout << categoria << sueldo*(1.0+tasa);
+}

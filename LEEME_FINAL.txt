@@ -1,0 +1,98 @@
+COMPILADOR II - FASE FINAL
+
+INICIO
+1. Abre PowerShell en la carpeta del proyecto.
+2. Ejecuta: .\iniciar.ps1
+3. Abre cualquier .txt de ejercicios/grupo_XX.
+4. Codigo Intermedio genera y muestra el .tm y la vista de tres direcciones .ci.
+5. Ejecutar regenera desde el editor actual y abre una ventana independiente de ejecucion.
+6. En la ventana de ejecucion, espera el estado Esperando un dato y escribe en su campo de entrada. Pulsa Enter o Enviar; no necesitas escribir g.
+7. Detener interrumpe la ejecucion sin bloquear el IDE. Cerrar la ventana de ejecucion tambien detiene el programa activo.
+
+Si Windows bloquea scripts, puedes invocar directamente:
+.\venv\Scripts\python.exe .\IDE\main.py
+No uses los ejecutables antiguos de IDE/dist: pertenecen a una version anterior.
+
+EJERCICIOS
+Hay 60 programas, cinco por cada uno de los 12 grupos del PDF.
+Cada programa tiene un .entrada.txt con datos de prueba y un .esperado.txt con resultados numericos.
+El archivo ejercicios/LEEME.txt y casos.json documentan formato de entrada y convenciones.
+Los enunciados con formulas o tablas en imagen se revisaron visualmente.
+No se necesita implementar arreglos para estos ejercicios: los datos se procesan secuencialmente.
+
+ARCHIVOS DE SALIDA
+Cada compilacion correcta guarda fuente.txt, programa.tm y programa.ci en una carpeta
+nueva dentro de IDE/salida_tm. La barra de estado muestra su ubicacion.
+El .ci se produce directamente desde el AST, por un camino paralelo al .tm; no se ejecuta en TM.
+Los botones Ver .tm, Ver .ci y Ver fuente abren el archivo guardado en un visor. Abrir carpeta abre su ubicacion en Windows.
+Estos botones estan en el IDE y en la ventana de ejecucion. Los del IDE se invalidan al editar; los de la ventana conservan la compilacion que esta ejecutando.
+Editar el fuente o cambiar de pestana invalida las vistas de generacion.
+Un error de analisis/generacion impide iniciar el simulador con una salida anterior.
+
+LENGUAJE
+main { ... }
+Tipos: int, float, bool y string. Inicializacion a cero/false o cadena vacia en cada declaracion.
+Declaraciones y asignaciones; cin >> a >> b; cout << "texto" << expresion;
+if (condicion) then ... else ... end
+while (condicion) { ... } o while (condicion) ... end
+Do con cuerpo entre llaves: do { ... } while (condicion); o until (condicion);
+Do sin llaves tambien se admite para cuerpos simples; si contiene un while interior, usa llaves.
+Operadores: + - * / % ^, signos unarios, ++ -- (prefijo/postfijo), comparaciones, && || !.
+&& y || tienen cortocircuito. ^ se asocia a la derecha: 2^3^2 es 2^(3^2).
+La potencia tiene prioridad sobre el signo: -2^2 es -(2^2).
+Las cadenas se admiten como variables string y literales, con escapes como \n y comillas escapadas. Ver ejemplos_strings/LEEME.txt.
+
+TIPOS Y LIMITES
+int: entero de 32 bits. El simulador informa desbordamiento en vez de devolver un entero incorrecto.
+float: double de C. Aritmetica mixta promueve int a float. Asignar float a int es error semantico.
+int/int conserva division entera: 7/2 = 3. Para promedios usa 7.0/2, 1.0/i o un operando float.
+El residuo entero sigue C: -7%2 = -1. Exponentes enteros: 0^0 se define como 1.
+Base int requiere exponente no negativo. Base float permite exponente entero negativo mediante reciproco.
+No se admiten exponentes fraccionarios. Division entre cero y valores reales no finitos son errores.
+La TM tiene 65536 instrucciones y celdas por banco de memoria; limite de 10 millones de pasos por ejecucion.
+Los registros enteros y reales y sus memorias son bancos distintos; GP, MP y PC siguen siendo enteros.
+Estas extensiones estan en Tiny/TM.C; el .tm ampliado requiere tm_reales.exe, no el TM.EXE DOS original.
+Los archivos TINY originales son referencia de Louden; el generador que usa el IDE es IDE/generador.py.
+
+PRUEBAS Y RECOMPILACION
+.\probar.ps1 ejecuta las pruebas funcionales y de interfaz sin abrir ventanas de prueba.
+.\compilar_tm.ps1 recompila Tiny/TM.C con GCC de MSYS2 UCRT64.
+Equivalente desde MSYS2: gcc -x c -std=gnu11 -O2 -Wall -Wextra -Werror TM.C -o tm_reales.exe
+El ejecutable nativo de Windows ya viene incluido. Python 3.10+ y PyQt6 son necesarios para el IDE.
+
+CONSOLA OPCIONAL
+.\venv\Scripts\python.exe IDE\cli.py ejercicios\grupo_01\01_inverso.txt --ejecutar --entrada ejercicios\grupo_01\01_inverso.txt.entrada.txt
+Esta ruta tambien genera .tm y .ci y usa el mismo compilador y simulador que la interfaz.
+El simulador conserva el modo interactivo antiguo: tm_reales.exe archivo.tm, comandos g/c/r/i/d/t/q.
+
+REVISION DOCENTE
+El PDF de entrega evalua instrucciones TM visibles y ejecucion como evidencias distintas.
+Practica con entradas diferentes a los archivos de ejemplo. Las pruebas no garantizan entradas de tamano ilimitado.
+Confirmar las convenciones ambiguas que se detallan en ejercicios/LEEME.txt: descuentos, Fibonacci,
+area lateral del cilindro, tarifa de bloque telefonico y fin de datos cuando el enunciado no lo especifica.
+
+VENTANA DE EJECUCION
+La ventana es independiente y no bloquea el editor. El estado tiene texto y color:
+El estado es una etiqueta discreta sin recuadro: azul suave al ejecutar, ambar al esperar,
+verde al finalizar, rojo ante error y gris al detener. La entrada usa los mismos fondos y
+bordes que la salida. Las entradas enviadas aparecen con >.
+Los mensajes de tu programa y resultados aparecen sin prefijos tecnicos.
+La casilla Mostrar depuracion de TM permite consultar IN/INF, OUT/OUTF y HALT aparte.
+Los errores de ejecucion permanecen visibles, aunque la depuracion este oculta.
+Reiniciar esta compilacion vuelve a ejecutar la fuente guardada de esa ventana,
+aunque hayas editado el programa en el IDE. Para ejecutar lo editado usa Ejecutar en el IDE.
+La ventana valida el tipo de entrada. Usa punto decimal para reales; string recibe una linea completa, incluso vacia, conservando espacios.
+
+PROTOCOLO DEL SIMULADOR
+--ide archivo.tm: stdout contiene solo salida del programa; stderr contiene eventos JSON
+con prefijo @TM (inicio, espera de entrada, resultado, HALT o error).
+El IDE procesa eventos aunque lleguen fragmentados y no filtra cadenas impresas por el usuario.
+--run y el modo interactivo conservan sus diagnosticos de consola anteriores.
+
+TEMA Y STRINGS
+La ventana, los visores y los archivos siguen automaticamente el tema oscuro/claro del IDE.
+Cambiar el tema durante una ejecucion conserva el contenido y el dato aun no enviado.
+string soporta declaracion, asignacion, lectura de linea completa, concatenacion y comparacion.
+Los limites y ejemplos estan en ejemplos_strings/LEEME.txt. El compilador genera instrucciones
+LDCS, LDS, STS, INS, OUTS, CATS y CMPS, ejecutadas por la TM C ampliada.
+La salida sigue limpia: los eventos tecnicos permanecen en la vista de depuracion opcional.

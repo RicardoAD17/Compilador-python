@@ -1,0 +1,8 @@
+// Grupo 8, ejercicio 3: Descuento por monto
+main {
+float monto,tasa; cin >> monto;
+if(monto<500.0) then tasa=0.0; else if(monto<=1000.0) then tasa=0.05;
+else if(monto<=7000.0) then tasa=0.11; else if(monto<=15000.0) then tasa=0.18;
+else tasa=0.25; end end end end
+cout << monto*(1.0-tasa);
+}

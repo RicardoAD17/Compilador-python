@@ -1,0 +1,14 @@
+// Grupo 12, ejercicio 4: Votos y porcentajes de candidatos
+main {
+int voto,a,b,c,d,total; float porcentaje; a=0; b=0; c=0; d=0; total=0;
+cin >> voto;
+while(voto!=0) {
+ if(voto==1) then a++; else if(voto==2) then b++; else if(voto==3) then c++; else if(voto==4) then d++; end end end end
+ if(voto>=1 && voto<=4) then total++; end
+ cin >> voto;
+}
+cout << a; if(total>0) then porcentaje=a*100.0/total; else porcentaje=0.0; end cout << porcentaje;
+cout << b; if(total>0) then porcentaje=b*100.0/total; else porcentaje=0.0; end cout << porcentaje;
+cout << c; if(total>0) then porcentaje=c*100.0/total; else porcentaje=0.0; end cout << porcentaje;
+cout << d; if(total>0) then porcentaje=d*100.0/total; else porcentaje=0.0; end cout << porcentaje;
+}

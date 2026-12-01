@@ -1,0 +1,4 @@
+// Grupo 2, ejercicio 2: Temperatura a partir de sonidos
+main {
+float sonidos,t; cin >> sonidos; if(sonidos>=0.0) then t=sonidos/4.0+40.0; cout << t; else cout << -1; end
+}

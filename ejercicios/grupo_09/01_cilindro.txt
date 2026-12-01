@@ -1,0 +1,4 @@
+// Grupo 9, ejercicio 1: Area lateral y volumen de cilindro
+main {
+float r,h,pi; cin >> r >> h; pi=3.141592653589793; cout << 2.0*pi*r*h << pi*r^2*h;
+}

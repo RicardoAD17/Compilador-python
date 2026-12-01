@@ -1,0 +1,7 @@
+// Grupo 6, ejercicio 3: Costo de internacion
+main {
+int tipo,edad,dias; float tarifa,total; cin >> tipo >> edad >> dias; tarifa=0.0;
+if(tipo==1) then tarifa=25.0; else if(tipo==2) then tarifa=16.0;
+else if(tipo==3) then tarifa=20.0; else if(tipo==4) then tarifa=32.0; end end end end
+total=tarifa*dias; if(edad>=14 && edad<=22) then total=total*1.10; end cout << total;
+}

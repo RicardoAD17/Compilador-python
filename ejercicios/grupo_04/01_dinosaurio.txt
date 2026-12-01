@@ -1,0 +1,4 @@
+// Grupo 4, ejercicio 1: Conversion de libras y pies
+main {
+float peso,longitud; cin >> peso >> longitud; cout << peso*0.45359237 << longitud*0.3048;
+}

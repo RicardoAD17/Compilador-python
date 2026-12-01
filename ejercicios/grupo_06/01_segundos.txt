@@ -1,0 +1,4 @@
+// Grupo 6, ejercicio 1: Segundos en un numero de dias
+main {
+int dias; cin >> dias; cout << dias*24*60*60;
+}

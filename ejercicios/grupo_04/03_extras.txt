@@ -1,0 +1,10 @@
+// Grupo 4, ejercicio 3: Sueldo con horas extras
+main {
+int categoria,horas; float sueldo,tarifa; cin >> sueldo >> horas >> categoria;
+if(horas>30) then horas=30; end
+if(horas<0) then horas=0; end
+tarifa=0.0;
+if(categoria==1) then tarifa=30.0; else if(categoria==2) then tarifa=38.0;
+else if(categoria==3) then tarifa=50.0; else if(categoria==4) then tarifa=70.0; end end end end
+cout << sueldo+horas*tarifa;
+}

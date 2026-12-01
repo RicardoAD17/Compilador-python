@@ -1,0 +1,18 @@
+// Grupo 12, ejercicio 5: Ventas y recaudacion de estadio
+main {
+float p1,p2,p3,p4,p5,precio,importe,total; int clave,cantidad,c1,c2,c3,c4,c5;
+cin >> p1 >> p2 >> p3 >> p4 >> p5;
+c1=0; c2=0; c3=0; c4=0; c5=0; total=0.0;
+cin >> clave >> cantidad;
+while(clave!=-1) {
+ precio=0.0;
+ if(clave==1) then precio=p1; c1=c1+cantidad;
+ else if(clave==2) then precio=p2; c2=c2+cantidad;
+ else if(clave==3) then precio=p3; c3=c3+cantidad;
+ else if(clave==4) then precio=p4; c4=c4+cantidad;
+ else if(clave==5) then precio=p5; c5=c5+cantidad; end end end end end
+ importe=precio*cantidad; total=total+importe;
+ cout << clave << cantidad << importe;
+ cin >> clave >> cantidad;
+} cout << c1 << c2 << c3 << c4 << c5 << total;
+}

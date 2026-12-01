@@ -1,0 +1,4 @@
+// Grupo 11, ejercicio 1: Cambio de una compra
+main {
+float costo,pago; cin >> costo >> pago; cout << pago-costo;
+}

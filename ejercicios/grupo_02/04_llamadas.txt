@@ -1,0 +1,10 @@
+// Grupo 2, ejercicio 4: Costo de conjunto de llamadas
+main {
+int n,i,tipo,minutos,locales; float costo,total; cin >> n; i=0; locales=0; total=0.0;
+while(i<n) { cin >> tipo >> minutos; costo=0.0;
+ if(tipo==1) then costo=7.59; if(minutos>3) then costo=costo+(minutos-3)*3.03; end
+ else if(tipo==2) then costo=1.20; if(minutos>3) then costo=costo+(minutos-3)*0.48; end
+ else if(tipo==3) then locales++; if(locales>50) then costo=0.60; end end end end
+ total=total+costo; i++;
+} cout << total;
+}

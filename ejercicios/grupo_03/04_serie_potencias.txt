@@ -1,0 +1,4 @@
+// Grupo 3, ejercicio 4: Suma de i elevado a i
+main {
+int n,i; float base,s; cin >> n; i=1; s=0.0; while(i<=n) { base=i; s=s+base^i; i++; } cout << s;
+}

@@ -1,0 +1,10 @@
+// Grupo 1, ejercicio 4: Termino N de Fibonacci
+main {
+int n,a,b,i,s; cin >> n; a=0; b=1; i=2;
+if(n<1) then cout << -1; else
+ if(n==1) then cout << a; else
+  while(i<n) { s=a+b; a=b; b=s; i++; }
+  cout << b;
+ end
+end
+}

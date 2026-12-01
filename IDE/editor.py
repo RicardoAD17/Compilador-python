@@ -4,6 +4,7 @@ from PyQt6.QtCore import Qt, QRect
 from PyQt6.QtGui import QSyntaxHighlighter, QTextCharFormat, QColor, QFont
 from PyQt6.QtCore import QRegularExpression
 from analizador_lexico.analizador import TOKEN_ESPECIFICATION
+from tema import colores_lexicos
 class LineNumberArea(QWidget):
     """Widget que dibuja los números de línea en el margen."""
     def __init__(self, editor):
@@ -18,23 +19,13 @@ class LineNumberArea(QWidget):
 class ResaltadorLexico(QSyntaxHighlighter):
     def __init__(self, document):
         super().__init__(document)
+        self.configurar_tema(True)
+
+    def configurar_tema(self, oscuro):
         self.reglas = []
 
         # 1. Definimos un "Diccionario de Colores" basado en los NOMBRES de tus tokens
-        colores = {
-            'ENTERO': QColor("#D19A66"),               # Color 1
-            'FLOTANTE': QColor("#D19A66"),             # Color 1
-            'IDENTIFICADORES': QColor("#E06C75"),      # Color 2
-            'COMENTARIO_LINEA': QColor("#98C379"),     # Color 3
-            'PALABRAS_RESERVADAS': QColor("#C678DD"),  # Color 4
-            'OP_ARIT': QColor("#56B6C2"),              # Color 5
-            'OP_RELACIONAL': QColor("#E5C07B"),        # Color 6
-            'OP_LOG': QColor("#E5C07B"),               # Color 6
-            'STRING': QColor("#ABB2BF"),               # Cadenas
-            'CHAR': QColor("#ABB2BF"),                 # Caracteres
-            'SIMBOLOS': QColor("#ABB2BF"),             # Símbolos
-            'ASIGNACION': QColor("#ABB2BF")            # Asignación
-        }
+        colores = {nombre: QColor(color) for nombre, color in colores_lexicos(oscuro).items()}
 
         # 2. Recorremos TU lista del analizador para crear las reglas visuales.
         # Usamos reversed() porque en la interfaz gráfica, la última regla aplicada 
@@ -57,10 +48,11 @@ class ResaltadorLexico(QSyntaxHighlighter):
         # 3. Configuración manual solo para los comentarios Multilínea 
         # (Porque PyQt necesita tratarlos diferente visualmente debido a los saltos de línea)
         self.formato_coment_multi = QTextCharFormat()
-        self.formato_coment_multi.setForeground(QColor("#98C379")) # Color 3
+        self.formato_coment_multi.setForeground(colores["COMENTARIO_LINEA"]) # Color 3
         self.formato_coment_multi.setFontItalic(True)
         self.inicio_comentario = QRegularExpression(r'/\*')
         self.fin_comentario = QRegularExpression(r'\*/')
+        self.rehighlight()
 
     def highlightBlock(self, text):
         # Aplicar las reglas de una línea
@@ -116,6 +108,7 @@ class CodeEditor(QPlainTextEdit):
 
     def set_theme(self, is_dark):
         self.is_dark_theme = is_dark
+        self.resaltador.configurar_tema(is_dark)
         self.line_number_area.update() # Fuerza a redibujar la barra de números
 
     def line_number_area_width(self):

@@ -1,0 +1,8 @@
+// Grupo 9, ejercicio 4: Primos menores que M
+main {
+int m,n,d,total; bool primo; cin >> m; n=2; total=0;
+while(n<m) { d=2; primo=true;
+ while(d<=n/d && primo) { if(n%d==0) then primo=false; end d++; }
+ if(primo) then cout << n; total++; end n++;
+} cout << total;
+}

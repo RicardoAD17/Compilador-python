@@ -1,0 +1,4 @@
+// Grupo 6, ejercicio 2: Calificacion aprobatoria
+main {
+float nota; cin >> nota; if(nota>=8.0) then cout << 1; else cout << 0; end
+}
