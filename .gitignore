@@ -1,0 +1,26 @@
+# Python: dependencias y caches locales
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Resultados de empaquetado; main.spec sigue siendo codigo versionado
+/IDE/build/
+/IDE/dist/
+/build/
+/dist/
+*.obj
+*.o
+
+# Ejecutables antiguos o generados; conservar el simulador que utiliza el IDE
+*.exe
+!/Tiny/tm_reales.exe
+
+# Salidas de ejecucion y pruebas manuales locales
+/IDE/salida_tm/
+/ejercicios/**/salidas/
+/IDE/prueba_*.tm
+/Tiny/prueba_*.tm
+/IDE/arbol_sintactico.txt
+/a.txt
